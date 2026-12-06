@@ -1,0 +1,96 @@
+{
+  "created_unix": 1796349770.428125,
+  "elapsed_sec": 35.1,
+  "args": {
+    "seeds": 30,
+    "T": 400,
+    "alpha": 0.1,
+    "output": "artifacts/runs/synthetic_20261204b",
+    "workers": 8
+  },
+  "n_jobs": 2172,
+  "n_rows": 8688,
+  "cells": [
+    [
+      "stable",
+      "news"
+    ],
+    [
+      "stable",
+      "noise"
+    ],
+    [
+      "stress",
+      "news"
+    ],
+    [
+      "stress",
+      "noise"
+    ],
+    [
+      "level_shift",
+      "news"
+    ],
+    [
+      "level_shift",
+      "noise"
+    ],
+    [
+      "adversarial",
+      "-"
+    ]
+  ],
+  "K_dK": [
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      8
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      5,
+      8
+    ]
+  ],
+  "gammas": [
+    0.01,
+    0.05
+  ],
+  "methods": {
+    "aci_first": [
+      "first",
+      "first"
+    ],
+    "aci_mature": [
+      "mature",
+      "mature"
+    ],
+    "ra_aci": [
+      "ra",
+      "latest"
+    ],
+    "oracle": [
+      "oracle",
+      "oracle"
+    ]
+  },
+  "source_sha256": "03266baa53749eaf15a17f706798b7066c8e96ddbf05a181a93d922c9ff36820",
+  "python": "3.11.16 (main, Aug 14 2026, 15:24:25) [Clang 22.1.3 ]",
+  "numpy": "2.4.6",
+  "pandas": "3.1.2",
+  "platform": "macOS-27.2.1-arm64-arm-64bit"
+}

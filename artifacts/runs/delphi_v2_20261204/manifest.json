@@ -1,0 +1,68 @@
+{
+  "created_unix": 1796361341.988183,
+  "elapsed_sec": 45.3,
+  "protocol_v2_sha256": "d3ab61b1b522fe2ee0f4b48948b6ee5fec2689fa7e443b3970c25dec91b6a005",
+  "source_sha256": "24867e158c370e9a9e12ddb406af4edac31c7c50cb0be1976255cd59f32485d4",
+  "raw_data": {
+    "fluview_nat.json.gz": "04375884d4366518d4b23c9ec408a2ea72dd0e60ff800c5e4b1d00fcf1acb0b3",
+    "fluview_hhs1.json.gz": "7f80972d68075bdd987bca4db57f478bbc75a7cc162afaf99d4b3abcdf8bb2b4",
+    "fluview_hhs2.json.gz": "cd5cb8f3ebffb671e1f4efd2bbdcb54da9678d049fe885d3aec588661e66ba1f",
+    "fluview_hhs3.json.gz": "9c7cacbaaf16442c64aa8c515db50c5fd336fd0d000f4ee7b83a2558a4bc03d2",
+    "fluview_hhs4.json.gz": "b4cb81ddf5d720f2e87e0e97a18bd9a65b4d8a1e55b8bb2a462e1c7153de4e8a",
+    "fluview_hhs5.json.gz": "9aa174a8a10acbea07513be33dd86fefe8fe0d5c83640bbf3961ca03f6b7abc1",
+    "fluview_hhs6.json.gz": "59eef2f882d8ef6051e814ad791475a0f646ec258dafcb434f82cb00ad6b6c95",
+    "fluview_hhs7.json.gz": "20d977e45ecd72d94fe0da6d383181ae7678bba321f24043c46abf9aa9cf1a52",
+    "fluview_hhs8.json.gz": "7eab8df1ef361dce5f483315531284e72e6e1f0f3b22713006b425b2a24c275c",
+    "fluview_hhs9.json.gz": "050e2c46301920a4ec16c630551fc45d54acb0552ea34f558b1c0a3e1caa4892",
+    "fluview_hhs10.json.gz": "318b2bed239dddd062f7e107da5d24ba08d3ee77c80806532ff4c3c1c2f3d09f"
+  },
+  "regions": [
+    "nat",
+    "hhs1",
+    "hhs2",
+    "hhs3",
+    "hhs4",
+    "hhs5",
+    "hhs6",
+    "hhs7",
+    "hhs8",
+    "hhs9",
+    "hhs10"
+  ],
+  "spans": {
+    "primary": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        12
+      ],
+      201001,
+      202540
+    ],
+    "long": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        12,
+        26
+      ],
+      201001,
+      202526
+    ]
+  },
+  "window": 156,
+  "python": "3.11.16 (main, Aug 14 2026, 15:24:25) [Clang 22.1.3 ]",
+  "numpy": "2.4.6",
+  "pandas": "3.1.2",
+  "platform": "macOS-27.2.1-arm64-arm-64bit"
+}

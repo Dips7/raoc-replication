@@ -1,0 +1,13 @@
+{
+  "title": "Revision-Aware Online Conformal Prediction: replication package",
+  "upload_type": "software",
+  "description": "Code, pre-registered protocols with SHA-256 records, and run manifests and results for 'Revision-Aware Online Conformal Prediction: Final-Vintage Coverage When Labels Are Released Provisionally and Revised' (Gurung, Bhattarai and Thakur, submitted to Machine Learning, 2026). Raw data are public and are downloaded by the included scripts, which record SHA-256 checksums.",
+  "creators": [
+    {"name": "Gurung, Dipesh", "orcid": "0009-0009-0335-2267", "affiliation": "Lord Buddha Education Foundation (LBEF Campus), Kathmandu, Nepal"},
+    {"name": "Bhattarai, Binod", "orcid": "0009-0006-6691-5264", "affiliation": "Noida International University, Greater Noida, India"},
+    {"name": "Thakur, R.N.", "orcid": "0000-0003-3911-4358", "affiliation": "Lord Buddha Education Foundation (LBEF Campus), Kathmandu, Nepal"}
+  ],
+  "license": "MIT",
+  "keywords": ["conformal prediction", "online learning", "data revisions", "real-time data", "nowcasting", "disease surveillance"],
+  "access_right": "open"
+}

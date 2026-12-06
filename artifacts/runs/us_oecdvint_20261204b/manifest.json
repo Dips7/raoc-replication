@@ -1,0 +1,142 @@
+{
+  "created_unix": 1796355402.4573991,
+  "elapsed_sec": 15.4,
+  "suite": "us_oecd_vintages",
+  "forecaster": "ar_bic_stationary",
+  "baselines": [
+    "kuang_da",
+    "kuang_ds",
+    "kuang_ra",
+    "kuang_bm",
+    "kuang_ot",
+    "agaci",
+    "saocp",
+    "pid"
+  ],
+  "d1": {
+    "gdp": 1,
+    "emp": 2,
+    "ip": 3,
+    "retail": 4,
+    "unemp": 2,
+    "cpi": 2
+  },
+  "protocol_sha256": "9f25e949731b759927ff6461b8184d8e03d2d0d0f18e2a76f8be4938f4b2e6d6",
+  "source_sha256": "daca0b325f66ac599be581deee401bc59b1223cb235e0bebba094444dbb76c73",
+  "raw_data": {
+    "gdp_USA.csv.gz": "a142cf8677c780510208556cce4e7896e9ba11b2c5e70ede65894470bc1dbd06",
+    "emp_USA.csv.gz": "d1c09f4ba5a45908c7a48ca13ce1a0f1008c6098844f101739e9a8ca533eddf8",
+    "ip_USA.csv.gz": "0c2bf52458296b5cfd1a84a9387fb366f272f769211d49b51f9d8b69a06353e4",
+    "retail_USA.csv.gz": "349da71c555ea13fad8351b3ca2a4b13da2518711d41080d469f54a47e0c20b8",
+    "unemp_USA.csv.gz": "618532beff1c22042b9ecbf3e957dd02b5123649b8eecf5c43e3dd03b5d962c7",
+    "cpi_USA.csv.gz": "903a4a490a5d6a4f51502d6c218229bd7211edb9e37fd6422dc2e90ab3da29c0"
+  },
+  "cfg": {
+    "gdp": {
+      "freq": "Q",
+      "K": 5,
+      "K_sens": 9,
+      "window": 40,
+      "activity": null,
+      "transform": "dlog",
+      "ep": "2020Q1",
+      "ep_len": 8
+    },
+    "emp": {
+      "freq": "M",
+      "K": 13,
+      "K_sens": 25,
+      "window": 120,
+      "ep": "2020-01",
+      "ep_len": 24,
+      "activity": "_T",
+      "transform": "dlog"
+    },
+    "ip": {
+      "freq": "M",
+      "K": 13,
+      "K_sens": 25,
+      "window": 120,
+      "ep": "2020-01",
+      "ep_len": 24,
+      "activity": "BTE",
+      "transform": "dlog"
+    },
+    "retail": {
+      "freq": "M",
+      "K": 13,
+      "K_sens": 25,
+      "window": 120,
+      "ep": "2020-01",
+      "ep_len": 24,
+      "activity": "G47",
+      "transform": "dlog"
+    },
+    "unemp": {
+      "freq": "M",
+      "K": 13,
+      "K_sens": 25,
+      "window": 120,
+      "ep": "2020-01",
+      "ep_len": 24,
+      "activity": "_T",
+      "transform": "diff"
+    },
+    "cpi": {
+      "freq": "M",
+      "K": 13,
+      "K_sens": 25,
+      "window": 120,
+      "ep": "2020-01",
+      "ep_len": 24,
+      "activity": "_Z",
+      "transform": "dlog",
+      "ep2": "2021-04",
+      "ep2_len": 24
+    }
+  },
+  "variants": {
+    "aci_first": [
+      "aci_first",
+      null
+    ],
+    "aci_mature": [
+      "aci_mature",
+      null
+    ],
+    "ra_aci": [
+      "ra_aci",
+      null
+    ],
+    "oracle": [
+      "oracle",
+      null
+    ],
+    "ra_aci_buffer": [
+      "ra_aci_buffer",
+      null
+    ],
+    "ra_aci_regime": [
+      "ra_aci",
+      "vol"
+    ]
+  },
+  "steps": [
+    "const_0.02",
+    "const_0.01",
+    "const_0.05",
+    "decay_0.05"
+  ],
+  "alphas": [
+    0.1,
+    0.2
+  ],
+  "spans": [
+    "primary",
+    "long"
+  ],
+  "python": "3.11.16 (main, Aug 14 2026, 15:24:25) [Clang 22.1.3 ]",
+  "numpy": "2.4.6",
+  "pandas": "3.1.2",
+  "platform": "macOS-27.2.1-arm64-arm-64bit"
+}

@@ -1,0 +1,102 @@
+{
+  "created_unix": 1796352267.568779,
+  "elapsed_sec": 15.3,
+  "protocol_sha256": "e323dc3a200c38b9659677bbd78fc8a7ff15c81c70080603531bede436aa996a",
+  "source_sha256": "b0d01c6d1722415c5d57252f736bb13d88bccf864139c6bcd44f19e33a59f8af",
+  "raw_data": {
+    "gdp_CAN.csv.gz": "17f2aea22e1cdc9f5e5f48916c2fa0025b0acd01ea442f70cf1189403f8589e9",
+    "gdp_FRA.csv.gz": "8f6264c1d128d32ad518ca41970a7577e7a399116e9126e152d3536cb035e1e6",
+    "gdp_DEU.csv.gz": "31486965a4b16ba60f9b3c86b7757c8861e099297c0a3e85de009c08b0c7b16b",
+    "gdp_ITA.csv.gz": "b0f4e907d207b67066b4233e708ae9990cbe059badcbd156e81ddd7f1da77306",
+    "gdp_JPN.csv.gz": "edbd0c36ffbedfc0def0e3f83e712fad2c2bf3296c0d786713d98460b96ea69b",
+    "gdp_GBR.csv.gz": "2f555f448b61a45cb2ba20b5ebbe25926d2c58119472629b9719cdbcbeebb2b4",
+    "gdp_USA.csv.gz": "a142cf8677c780510208556cce4e7896e9ba11b2c5e70ede65894470bc1dbd06",
+    "ip_CAN.csv.gz": "66d95b9420e293b221ba415ffc6dd3dc9b33238b7e6940d33cdc7b3b4cd11aa3",
+    "ip_FRA.csv.gz": "d3c0ecd74e224fc381fd0672f9852515021b91b5b7b9db4d60c4b637a09e744b",
+    "ip_DEU.csv.gz": "2435fcef607128a540353366cdd6fb94d2b07e4b88c3ab2a82c8906c830c329f",
+    "ip_ITA.csv.gz": "519feeacbcc82686d322a456d245ef081601828a88362bef5a68f64522e00941",
+    "ip_JPN.csv.gz": "668861e9be3a6037732200c6af7e4bcd1dda08e9978ec80b5ccbc4e6d65afecb",
+    "ip_GBR.csv.gz": "56ba6d73f58a9936f5b4d89fbb8288a79b2738c67e65645dc5d274e143071ba1",
+    "ip_USA.csv.gz": "0c2bf52458296b5cfd1a84a9387fb366f272f769211d49b51f9d8b69a06353e4"
+  },
+  "variants": {
+    "aci_first": [
+      "aci_first",
+      null
+    ],
+    "aci_mature": [
+      "aci_mature",
+      null
+    ],
+    "ra_aci": [
+      "ra_aci",
+      null
+    ],
+    "oracle": [
+      "oracle",
+      null
+    ],
+    "ra_aci_buffer": [
+      "ra_aci_buffer",
+      null
+    ],
+    "ra_aci_regime": [
+      "ra_aci",
+      "vol"
+    ]
+  },
+  "steps": [
+    "const_0.02",
+    "const_0.01",
+    "const_0.05",
+    "decay_0.05"
+  ],
+  "alphas": [
+    0.1,
+    0.2
+  ],
+  "spans": [
+    "primary",
+    "long"
+  ],
+  "cfg": {
+    "gdp": {
+      "freq": "Q",
+      "K": 5,
+      "K_sens": 9,
+      "window": 40,
+      "activity": null,
+      "ep": "2020Q1",
+      "ep_len": 8
+    },
+    "ip": {
+      "freq": "M",
+      "K": 13,
+      "K_sens": 25,
+      "window": 120,
+      "activity": "BTE",
+      "ep": "2020-01",
+      "ep_len": 24
+    }
+  },
+  "d1": {
+    "gdp_CAN": 1,
+    "gdp_FRA": 1,
+    "gdp_DEU": 1,
+    "gdp_ITA": 2,
+    "gdp_JPN": 2,
+    "gdp_GBR": 1,
+    "gdp_USA": 1,
+    "ip_CAN": 4,
+    "ip_FRA": 3,
+    "ip_DEU": 3,
+    "ip_ITA": 3,
+    "ip_JPN": 3,
+    "ip_GBR": 3,
+    "ip_USA": 3
+  },
+  "python": "3.11.16 (main, Aug 14 2026, 15:24:25) [Clang 22.1.3 ]",
+  "numpy": "2.4.6",
+  "pandas": "3.1.2",
+  "platform": "macOS-27.2.1-arm64-arm-64bit"
+}

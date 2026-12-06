@@ -1,0 +1,132 @@
+{
+  "created_unix": 1796356857.7843368,
+  "elapsed_sec": 5.5,
+  "protocol_sha256": "1d9c4e8497d21aed70c74187b8f5730b086a57679f63e305d088091b5d56c2d1",
+  "source_sha256": "496547bfc6b9e46187cffddccbeab8d7bba69ed0568801474b9dd051cbf83bdf",
+  "raw_data": {
+    "weo_2008-04.json.gz": "25a155cd56f36f7fd02d7648ecf4b7e1098da95a20f262d0fd5f1c03d080f26f",
+    "weo_2008-10.json.gz": "6eb023dc17e659de1ff36e335e0e3a24eaf7c5b3050612b67d251ef4e9546f8e",
+    "weo_2009-04.json.gz": "07c77aabbf84f0f89cff9d2ac619f68681a04a74b86de357051ce9eca07a30cb",
+    "weo_2009-10.json.gz": "c04037e846b7d9a35f33ff139ddd37482ed0217bd4ed0a80bc9f2307b139ab79",
+    "weo_2010-04.json.gz": "d6902fc9438808b1e6ec7b009c410c724a08297788ee84dc9cca3140a648198a",
+    "weo_2010-10.json.gz": "c7c64e378fd8dc8eb0f276c8da9ffb66c1a3caa9968917c8a1d3e514a810c07c",
+    "weo_2011-04.json.gz": "83a9efcf7b8dfb0e78fd1e0117c1f49766d84fc0a38a28575331921b2c5f8d8a",
+    "weo_2012-04.json.gz": "772457f41a208c955e8eca277db83a0a2397bc0de06dc3e3f779875a22e3e4c5",
+    "weo_2012-10.json.gz": "934bf2a80219a06478815c9a30f42151b96a9638496201a42ecf5d0041d32d3f",
+    "weo_2013-04.json.gz": "1f451dedd0ab8cafd5a09f30a09158444ef12e59c9968628ce260c2b0a2dc4eb",
+    "weo_2013-10.json.gz": "1c38299f33bb00fcb7a92a5bf6a2abfc9f7592d7d792e515cebb0fee161d5df5",
+    "weo_2014-04.json.gz": "6a69e4feb3b7dee999661d4931020765fc5cf1c8a08fbae7d6a92d5ef4d57622",
+    "weo_2014-10.json.gz": "2e8fa0c1f2da2a3d785b6a005b0deaad5d3518508ce06789bb9366011e5ea6f9",
+    "weo_2015-04.json.gz": "94f46d786d45d27b39fdf9c06770967a8ce4d4b3548ee1840d264dad7f94c92a",
+    "weo_2015-10.json.gz": "9d8f65ec253d0b6c6623ca3c9585ef8c4975f07574948c15ed0249551c0effe6",
+    "weo_2016-04.json.gz": "f83139950af5c01d257f6c03269da3934c026eb0cfd1cbbdf89224d29e1c9cbc",
+    "weo_2016-10.json.gz": "3ea6cd978498905eaf0073ed4a3fb3fa8190ffee3a68066c2345b604513b9da9",
+    "weo_2017-04.json.gz": "f08836b5d4231f49bda150dc6d41da56160ab191650a8b820481609fffac5f5d",
+    "weo_2017-10.json.gz": "c2c5fe0b825faca3f41af7772ae45293add67fe9675562c6b0b82db546060efa",
+    "weo_2018-04.json.gz": "fe01cd9b238d6a8c5cc51b1556a1cbd9e031128d1baad1f50169f77a08b0f2ba",
+    "weo_2018-10.json.gz": "62c30666838995ebddaa741de10394a8fe07077e1ce8c63d1751a030187be4e1",
+    "weo_2019-04.json.gz": "e9c630fd8f789f3f9e5b42abeb3728069747e879e5a11023c1db32c1a8bbc52d",
+    "weo_2019-10.json.gz": "b4f924be57d37fe2617ffdd8dd15ad322de69cf822980fc84b26ab1e8430dbdd",
+    "weo_2020-04.json.gz": "88eae39cc7d5bda75608259007997fb3260c8818c603df58905469305c8ad518",
+    "weo_2020-10.json.gz": "01ae1517549ab1dc7a1db194544adb3262cf2ccf4c4b629b0285c9e7e2f1282f",
+    "weo_2021-04.json.gz": "cea44e31c9eb63a879a463807312a33dc72c42acf28a3255e4849614d0e43202",
+    "weo_2021-10.json.gz": "060989a809791f9f2818ddc99beaac05a85eb9f504ca2658778bf7e64375ca11",
+    "weo_2022-04.json.gz": "d2fa04e14d00abce9fb39a9ac99c5aa0d442710b1d0e2ae716d1087acc89f15f",
+    "weo_2022-10.json.gz": "4d690622685341a0efc47cb359eb4f271a155b0c9b1b245419358203103a7265",
+    "weo_2023-04.json.gz": "9d818f31e186a1837067e753df0781f4b407fd5faa1b029169bb24b321999918",
+    "weo_2023-10.json.gz": "9a348810cea8d26a1adbc150ac4c0e4b7ecf8606cec55e2aae0463c1d1b2c220",
+    "weo_2024-04.json.gz": "40d8174041ae827202b015b226ec2e0786407493077f09b58d24f14717b8f7e9",
+    "weo_2024-10.json.gz": "e0af9d17e6fdf2dda3351424ae79272d65308dfd9933afd88627d6b8495be770",
+    "weo_2025-04.json.gz": "fef9d010f9aed0b8c3f451b74a156c78c84bad555c407cbfe55669652fc930de"
+  },
+  "countries": [
+    "NPL",
+    "BTN",
+    "BGD",
+    "LKA",
+    "MDV",
+    "JOR",
+    "BHR",
+    "OMN",
+    "QAT",
+    "KWT",
+    "FJI",
+    "MUS",
+    "BRB",
+    "SEN",
+    "CIV"
+  ],
+  "block": 30,
+  "window_years": 5,
+  "eval_start": 2014,
+  "spans": {
+    "primary": [
+      [
+        1,
+        2
+      ],
+      [
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ]
+    ],
+    "long": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021
+      ]
+    ]
+  },
+  "steps": [
+    "const_0.02",
+    "const_0.01",
+    "const_0.05",
+    "decay_0.05"
+  ],
+  "alphas": [
+    0.1,
+    0.2
+  ],
+  "baselines": [
+    "kuang_da",
+    "kuang_ds",
+    "kuang_ra",
+    "kuang_bm",
+    "kuang_ot",
+    "agaci",
+    "saocp",
+    "pid"
+  ],
+  "python": "3.11.16 (main, Aug 14 2026, 15:24:25) [Clang 22.1.3 ]",
+  "numpy": "2.4.6",
+  "pandas": "3.1.2",
+  "platform": "macOS-27.2.1-arm64-arm-64bit"
+}

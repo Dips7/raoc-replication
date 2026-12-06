@@ -1,0 +1,8 @@
+# Versions used for the paper's runs (Python 3.11.16, macOS arm64): numpy 2.4.6, pandas 3.1.2.
+# The test suite also passes with numpy 2.5.3, pandas 3.0.5, scipy 1.18.1, matplotlib 3.11.2 (Python 3.11, Linux).
+numpy>=2.4
+pandas>=3.0
+scipy>=1.14
+matplotlib>=3.9
+openpyxl>=3.1      # only for the Philadelphia Fed files in the Kuang check
+pytest>=8

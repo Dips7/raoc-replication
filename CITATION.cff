@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite the paper and this archive."
+title: "Revision-Aware Online Conformal Prediction: replication package"
+version: 1.0.0
+date-released: 2026-12-06
+license: MIT
+repository-code: "https://github.com/Dips7/raoc-replication"
+authors:
+  - family-names: Gurung
+    given-names: Dipesh
+    orcid: "https://orcid.org/0009-0009-0335-2267"
+    affiliation: "Research Department, Lord Buddha Education Foundation (LBEF Campus), Kathmandu, Nepal"
+  - family-names: Bhattarai
+    given-names: Binod
+    orcid: "https://orcid.org/0009-0006-6691-5264"
+    affiliation: "Department of Computer Science and Engineering, School of Sciences, Noida International University, Greater Noida, India"
+    email: binoth25@gmail.com
+  - family-names: Thakur
+    given-names: R.N.
+    orcid: "https://orcid.org/0000-0003-3911-4358"
+    affiliation: "Lord Buddha Education Foundation (LBEF Campus), Kathmandu, Nepal"
+keywords:
+  - conformal prediction
+  - online learning
+  - data revisions
+  - real-time data
+  - nowcasting
+  - disease surveillance
+preferred-citation:
+  type: article
+  title: "Revision-Aware Online Conformal Prediction: Final-Vintage Coverage When Labels Are Released Provisionally and Revised"
+  authors:
+    - family-names: Gurung
+      given-names: Dipesh
+    - family-names: Bhattarai
+      given-names: Binod
+    - family-names: Thakur
+      given-names: R.N.
+  journal: "Machine Learning"
+  year: 2026
+  status: submitted
